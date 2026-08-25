@@ -1,0 +1,27 @@
+:root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #f8fafc;
+    --accent: #38bdf8;
+    --muted: #94a3b8;
+}
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.portfolio-header {
+    text-align: center;
+    padding: 4rem 1rem;
+    background: linear-gradient(180deg, #1e293b 0%, var(--bg) 100%);
+}
+.portfolio-header h1 { margin: 0; font-size: 2.5rem; }
+.headline { font-size: 1.2rem; color: var(--accent); margin-top: 0.5rem; }
+.portfolio-container { max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
+.section-card { background: var(--card); padding: 1.5rem; border-radius: 8px; margin-bottom: 1.5rem; border: 1px solid #334155; }
+.section-card h2 { margin-top: 0; color: var(--accent); border-bottom: 1px solid #334155; padding-bottom: 0.5rem; }
+ul { padding-left: 1.2rem; color: var(--muted); }
+li { margin-bottom: 0.5rem; color: var(--text); }
+p { color: var(--muted); line-height: 1.6; }

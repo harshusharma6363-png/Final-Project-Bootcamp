@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Portfolio Generator</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #121214;
+            color: #e1e1e6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .form-container {
+            background: #202024;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            text-align: center;
+            width: 100%;
+            max-width: 450px;
+        }
+        h1 { color: #00adb5; margin-bottom: 10px; }
+        .subtitle { color: #8e8e93; margin-bottom: 24px; font-size: 14px; }
+        label { display: block; text-align: left; margin-bottom: 5px; font-weight: 600; font-size: 14px; color: #00adb5;}
+        input[type="text"], input[type="file"] {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #323238;
+            border-radius: 4px;
+            background: #121214;
+            color: #fff;
+            box-sizing: border-box;
+        }
+        input[type="file"] {
+            padding: 8px;
+            cursor: pointer;
+        }
+        .divider-text {
+            margin: 10px 0;
+            color: #636366;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        button {
+            background: #00adb5;
+            color: #fff;
+            border: none;
+            padding: 14px 20px;
+            width: 100%;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        button:hover { background: #008c9e; }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h1>Portfolio Creator</h1>
+        <div class="subtitle">Generate a custom tech portfolio dynamically using AI</div>
+        
+        <!-- Form points directly to your Python backend address with file support -->
+        <form action="http://localhost:8080/generate" method="POST" enctype="multipart/form-data">
+            <label for="username">👤 Full Name</label>
+            <input type="text" id="username" name="username" placeholder="e.g., Ata Raain" required>
+            
+            <label for="role">💼 Target Job Role</label>
+            <input type="text" id="role" name="role" placeholder="e.g., Python Developer" required>
+            
+            <div class="divider-text">Optional Enhancements</div>
+            
+            <label for="resume_file">📄 Upload Existing Resume (.txt, .pdf, .docx, .csv)</label>
+            <input type="file" id="resume_file" name="resume_file" accept=".txt,.pdf,.docx,.doc,.csv">
+            
+            <button type="submit">Create Portfolio Layout ✨</button>
+        </form>
+    </div>
+</body>
+</html>
